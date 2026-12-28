@@ -1,22 +1,13 @@
 {
   "keys": [
     {
-      "key": "RUJ-8QQJ-872T-EPDU-9BKL-EDA9",
-      "hwid": "9DD8B498C6A42662",
-      "expires": "2027-01-27",
-      "plan": "30d",
+      "key": "RUJ-QAQL-SL8U-XPBM-3A9A-4D05",
+      "hwid": "6993660CFDD22504",
+      "expires": "2026-12-29T09:23:41",
+      "plan": "custom",
       "owner_chat_id": 8164472368,
       "username": "",
-      "issued_at": 1798448829
-    },
-    {
-      "key": "RUJ-F6RH-Q8S5-BQYR-D4K3-5898",
-      "hwid": "E4BB2CC5B3DC9BD3",
-      "expires": "2027-01-27",
-      "plan": "30d",
-      "owner_chat_id": 8164472368,
-      "username": "",
-      "issued_at": 1798449308
+      "issued_at": 1798449822
     }
   ]
 }
