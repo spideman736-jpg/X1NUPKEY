@@ -1,3 +1,13 @@
 {
-  "keys": []
+  "keys": [
+    {
+      "key": "RUJ-8QQJ-872T-EPDU-9BKL-EDA9",
+      "hwid": "9DD8B498C6A42662",
+      "expires": "2027-01-27",
+      "plan": "30d",
+      "owner_chat_id": 8164472368,
+      "username": "",
+      "issued_at": 1798448829
+    }
+  ]
 }
