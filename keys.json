@@ -8,6 +8,15 @@
       "owner_chat_id": 8164472368,
       "username": "",
       "issued_at": 1798448829
+    },
+    {
+      "key": "RUJ-F6RH-Q8S5-BQYR-D4K3-5898",
+      "hwid": "E4BB2CC5B3DC9BD3",
+      "expires": "2027-01-27",
+      "plan": "30d",
+      "owner_chat_id": 8164472368,
+      "username": "",
+      "issued_at": 1798449308
     }
   ]
 }
